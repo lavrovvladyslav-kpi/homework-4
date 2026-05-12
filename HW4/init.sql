@@ -21,7 +21,7 @@ LOAD DATA INFILE '/var/lib/mysql-files/titanic.csv'
     INTO TABLE titanic
     FIELDS TERMINATED BY ","
     ENCLOSED BY '"'
-    LINES TERMINATED BY "\n"
+    LINES TERMINATED BY "\r\n"
     IGNORE 1 ROWS
     (@PassengerId, @Survived, @Pclass, @Name, @Sex, @Age, @SibSp, @Parch, @Ticket, @Fare, @Cabin, @Embarked)
     SET
